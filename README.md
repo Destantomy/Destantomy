@@ -14,7 +14,7 @@ I prioritize clear, consistent communication throughout every project. I’m com
 [![Socials](https://skillicons.dev/icons?i=linkedin)](https://linkedin.com/in/destanto-muhamad-yusuf-497834272) [![Socials](https://skillicons.dev/icons?i=instagram)](https://instagram.com/itsdesta_)
 
 ### Core Skills :
-- Programming Languages : <br /> [![ProgrammingLanguages](https://skillicons.dev/icons?i=javascript,ts,php)](https://skillicons.dev) <br />
+- Programming Languages : <br /> [![ProgrammingLanguages](https://skillicons.dev/icons?i=javascript,ts,php,python)](https://skillicons.dev) <br />
 - WEB Fundamentals : <br /> [![WebFundamentals](https://skillicons.dev/icons?i=html,css)](https://skillicons.dev) <br />
 - Backend Frameworks : <br /> [![BackendFrameworks](https://skillicons.dev/icons?i=nodejs,nestjs,express,laravel)](https://skillicons.dev) ![Code-Igniter](https://img.shields.io/badge/CodeIgniter-%23EF4223.svg?style=for-the-badge&logo=codeIgniter&logoColor=white) ![Static Badge](https://img.shields.io/badge/hapi-js-orange?style=for-the-badge) <br />
 - Backend Tools : <br /> [![BackendTools](https://skillicons.dev/icons?i=postman)](https://skillicons.dev) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Static Badge](https://img.shields.io/badge/Nodemon-566573?style=for-the-badge&logo=Nodemon) <br />
