@@ -23,7 +23,7 @@ I prioritize clear, consistent communication throughout every project. I’m com
 - Frontend Routing : <br /> ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) <br />
 - Databases : <br /> [![Databases](https://skillicons.dev/icons?i=mysql,postgres,mongodb)](https://skillicons.dev) <br />
 - Containerization : <br />
-[![Messaging](https://skillicons.dev/icons?i=docker)](https://skillicons.dev) !
+[![Messaging](https://skillicons.dev/icons?i=docker)](https://skillicons.dev)
 - Package Managers : <br /> [![PackageManagers](https://skillicons.dev/icons?i=npm)](https://skillicons.dev) ![Static Badge](https://img.shields.io/badge/COMPOSER-6A6A6A?style=for-the-badge&logo=Composer) <br />
 - Version Control : <br /> [![VersionControl](https://skillicons.dev/icons?i=git,github,githubactions)](https://skillicons.dev) <br />
 - Auth/Security : <br /> ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Sanctum](https://img.shields.io/badge/Sanctum-blue?style=for-the-badge&logo=Sanctum) <br />
